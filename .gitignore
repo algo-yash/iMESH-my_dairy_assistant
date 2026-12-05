@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+backend/venv/
+.venv/
+*.egg-info/
+
+# Node / frontend
+node_modules/
+frontend/dist/
+frontend/coverage/
+frontend/playwright-report/
+frontend/test-results/
+
+# Secrets and local data
+.env
+.env.*
+!.env.example
+*.db
+*.sqlite3
+*.dump
+*.sql.gz
+
+# Editors and OS
+.DS_Store
+.idea/
+.vscode/
+*.log
